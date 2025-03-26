@@ -7,17 +7,83 @@ Vita Nova está comprometida con el desarrollo de soluciones tecnológicas innov
 
 ***
 
-Nuestro Equipo:
+## Nuestro Equipo:
 
-Oliver Vázquez Lima A01738020
+### Oliver Vázquez Lima A01738020
 
-Diego García González A01198976
+Instituto Tecnológico de Estudios Superiores de Monterrey
+Ingeniería en Tecnologías Computacionales
+4to semestre
+### Habilidades 
+-  Familiarización en base de datos
+- Lenguajes de programación (C++, Python y Matlab)
+- Creatividad para diseñar
+### Experiencia 
+- Creación de Base de datos en MySQL
+- Trabaje con Dbeaver
+- Sé trabajar con API rest usando Nodejs
 
-Willian Salomon Lemus Sanchez A00840101
+***
 
-Alejandro Vásquez Ávila A00839091
+### Diego García González A01198976
+Instituto Tecnológico de Estudios Superiores de Monterrey
+Ingeniería en Tecnologías Computacionales , Cuarto semestre
+### Habilidades 
+- C++ 
+- Python 
+- Httml/Css
+- JavaScript
+- Matlab
+### Experiencia 
+- Creación de Bases de Datos en Mysql
+- Creacion de Paginas Web usando HTTML/CSS
+- Experiencia con API REST usando node.js
+-Experiencia con el uso de Git para control de versiones en proyectos colaborativos.
 
-Rogiero De La Torre Maldonado A00838656
+***
 
+### Willian Salomon Lemus Sanchez A00840101
+Instituto Tecnológico de Estudios Superiores de Monterrey
+Ingeniería en Tecnologías Computacionales , Cuarto semestre
+Cuarto Semestre
+### Habilidades 
+- Programacion en C++ 
+- Programación en Python
+- Programación en HTML
+### Experiencia 
+- Creación de Bases de Datos en Mysql
+- Creacion de Paginas Web
+- Modelado en 3D
+
+***
+
+### Alejandro Vásquez Ávila A00839091
+Instituto Tecnológico de Estudios Superiores de Monterrey
+Ingeniería en Tecnologías Computacionales , Cuarto semestre
+### Habilidades 
+-  C++ N.I.
+-  C# N.I.
+-  Python N.I.
+-  Lua N.P.
+-  SQL N.P.
+### Experiencia 
+-  Creación de 3 videojuegos sencillos en Godot
+-  Creación de Mods de Terraria con scripting en C#
+-  Curso de 5 meses de Godot 
+-  Trabajé con API rest y las bases de NodeJs 
+
+***
+
+### Rogiero De La Torre Maldonado A00838656
+Instituto Tecnológico de Estudios Superiores de Monterrey
+Ingeniería en Tecnologías Computacionales , Cuarto semestre
+### Habilidades 
+- C++
+- Python
+- html
+-Matlab
+### Experiencia 
+- Creación de base de datos. 
+- En iot trabaje con Apis
 
 ### 
