@@ -60,13 +60,14 @@ Cuarto Semestre
 ### Alejandro Vásquez Ávila A00839091
 Instituto Tecnológico de Estudios Superiores de Monterrey
 Ingeniería en Tecnologías Computacionales , Cuarto semestre
-![](https://drive.google.com/file/d/1yvxqour8_BAxBfgD65hQLvf_yr3oOIJL/view?usp=drive_link)
+
 ### Habilidades 
 -  C++ N.I.
 -  C# N.I.
 -  Python N.I.
 -  Lua N.P.
 -  SQL N.P.
+
 ### Experiencia 
 -  Creación de 3 videojuegos sencillos en Godot
 -  Creación de Mods de Terraria con scripting en C#
