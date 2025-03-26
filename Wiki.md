@@ -60,6 +60,7 @@ Cuarto Semestre
 ### Alejandro Vásquez Ávila A00839091
 Instituto Tecnológico de Estudios Superiores de Monterrey
 Ingeniería en Tecnologías Computacionales , Cuarto semestre
+![](https://drive.google.com/file/d/1yvxqour8_BAxBfgD65hQLvf_yr3oOIJL/view?usp=drive_link)
 ### Habilidades 
 -  C++ N.I.
 -  C# N.I.
